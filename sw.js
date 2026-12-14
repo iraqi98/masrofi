@@ -1,5 +1,5 @@
 // مصروفاتي: يخلي التطبيق يشتغل بدون إنترنت. غيّر رقم النسخة بعد أي تعديل على الملفات.
-const CACHE = 'masrofi-v3';
+const CACHE = 'masrofi-v4';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
